@@ -2,5 +2,5 @@ Welcome to the SEIMS wiki!
 
 To be continued, and stay tuned!
 
-+ [developers-guide](doc/Developers.md)
-+ [preprocess](doc/Preprocess.md)
++ [developers-guide](https://github.com/seims/SEIMS/blob/master/doc/Developers.md)
++ [preprocess](https://github.com/seims/SEIMS/blob/master/doc/Preprocess.md)
