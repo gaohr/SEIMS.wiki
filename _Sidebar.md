@@ -4,6 +4,7 @@
 - Module development
   - [开发环境配置](Develop-environment)
   - [模块开发规范](Coding-protocol)
+  - [模块开发Demo](Module-demo)
   - [模块开发状态](Module-in-development)
 - SEIMS Theory
   - [总体介绍](Overall)
