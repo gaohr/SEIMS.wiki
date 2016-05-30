@@ -17,3 +17,5 @@
   - [To Be Continue](To Be Continue)
 - Case study
   - [店埠河上游小流域](Dianbu)
+- Others
+  - [Github简明操作指南](Git-guidance)
