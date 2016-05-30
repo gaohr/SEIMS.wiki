@@ -8,9 +8,9 @@ SEIMS（Spatially Explicit Integrated Modeling System）模型是由刘军志博
 
 ### 1. 知识储备
 
-+ 1. [Git简明操作](Others/Git-guidance)
++ 1. [Git简明操作](Git-guidance)
 + 2. [Python环境搭建](https://zhulj.net/python/2016/03/18/Python-Env-For-GISer.html)及语法学习
-+ 3. C++语法规范，可学习Google C++ Code Style（[EN](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)，[CN](http://www.cnblogs.com/ggjucheng/archive/2012/01/02/2310278.html)）
++ 3. C++语法规范，可学习[Google Code Style](https://github.com/google/styleguide)
 
 ### 2. 建议步骤
 
