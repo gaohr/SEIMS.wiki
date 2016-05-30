@@ -1,11 +1,19 @@
-
 - Compile and Install
   - [Windows](Windows)
   - [Linux](Linux)
 - Module development
-  - [开发者指南](Coding-protocol)
+  - [开发环境配置](Develop-environment)
+  - [模块开发规范](Coding-protocol)
   - [模块开发状态](Module-in-development)
 - SEIMS Theory
   - [总体介绍](Overall)
+- Run SEIMS
+  - [预处理程序配置](Construct-python-env)
+  - [数据准备](Data-preparation)
+  - [数据预处理](Data-preprocess)
+  - [模型配置](SEIMS-configuration)
+  - [运行及率定](Executation-and-calibration)
+- Post-process
+  - [To Be Continue](To Be Continue)
 - Case study
   - [店埠河上游小流域](Dianbu)
