@@ -12,6 +12,8 @@
 
 3. [代码同步与更新](#代码同步与更新)
 
+4. [克隆Wiki库](#克隆wiki库)
+
 
 ## Windows下安装Git
 Windows下推荐使用[msysgit](http://msysgit.github.io/)的Git工具，直接下载安装即可，安装完成后，`开始 -> Git -> Git Bash`，打开一个类似命令行的窗口，说明Git安装成功了。
@@ -107,5 +109,29 @@ git merge upstream/master
 	+ `git add .`
 	+ `git commit -m "merge conflict fixed"`
 	+ `git push -u origin master`
+
+[返回目录](#目录)
+
+## 克隆Wiki库
+
++ SEIMS所有文档采用Github Wiki进行管理，Wiki目录是独立于SEIMS代码库的，因此需要单独克隆。
+
+```
+cd <destination folder>
+git clone git@github.com:<yourname>/SEIMS。wiki.git
+
+e.g.,
+cd e:/code/hydro
+git clone git@github.com:crazyzlj/SEIMS.wiki.git
+```
+
++ 在该目录下，会出现`SEIMS.wiki`文件夹。
+
+```
+cd SEIMS.wiki
+```
+
++ Github Wiki采用Markdown语法的文本文件管理，建议利用MarkdownPad2 软件作为编辑器。 对Wiki内文章做出修改后，利用Git命令提交即可。
++ 值得一提的是，Wiki库只存在于`seims/SEIMS`中，我们所提交的修改将直接应用于源库中。
 
 [返回目录](#目录)
