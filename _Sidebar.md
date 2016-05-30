@@ -20,3 +20,4 @@
   - [店埠河上游小流域](Dianbu)
 - Others
   - [Github简明操作指南](Git-guidance)
+  - [MongoDB安装与配置](MongoDB-install-and-config)
