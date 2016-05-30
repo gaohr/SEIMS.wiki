@@ -25,7 +25,7 @@ SEIMS（Spatially Explicit Integrated Modeling System）模型是由刘军志博
 + 1. 详细学习[Git简明操作教程](Git-guidance)
 + 2. [配置预处理程序](Develop-environment)，并成功实现数据预处理（即顺利构建mongoDB数据库）
 + 3. [编译SEIMS程序（OMP版本）](Executation-and-calibration)，并按照[示例数据](Dianbu)运行，得到结果
-+ 4. [配置Visual Studio开发环境](Develep-environment)
++ 4. [配置Visual Studio开发环境](Develop-environment)
 + 5. 配合现有模块，学习[模块开发规范](Coding-protocol)
 + 6. 根据[模块开发Demo](Module-demo)，完整敲一遍代码，并编译、运行、调试
 + 7. 根据[现有模块开发状态](Module-in-development)，结合需要，进行现有模块测试、增加新模块等。
